@@ -35,7 +35,7 @@ We construct **OCT-Bench**, a comprehensive benchmark for evaluating multimodal 
 ## 🤗 Dataset <a id="dataset"></a>
 
 You can download 🤗**OCT-Bench**  from the Hugging Face:
-[MMKU-Bench](https://huggingface.co/datasets/baochenfu/OCT-Bench).
+[OCT-Bench](https://huggingface.co/datasets/baochenfu/OCT-Bench).
 
 The expected structure of files is:
 
