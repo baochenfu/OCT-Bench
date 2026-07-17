@@ -3,6 +3,10 @@
 
 # Can Multimodal Large Language Models Understand OCT?
 
+[![arXiv](https://img.shields.io/badge/arXiv-2603.15117-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2603.15117)
+[![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-MMKU-f59e0b)](https://huggingface.co/datasets/baochenfu/MMKU-Bench)
+[![GitHub](https://img.shields.io/badge/github-MMKU-blue?logo=github&logoColor=white)](https://github.com/baochenfu/OCT-Bench)
+
 </div>
 
 ## Table of Contents
@@ -24,12 +28,11 @@
   <img src="fig/overview.png" alt="Overview">
 </p>
 
-We construct **MMKU-Bench**, a comprehensive benchmark for multimodal knowledge updating, using free-form natural language knowledge to evaluate the effectiveness, robustness, and logical consistency of various knowledge injection methods.
+We construct **OCT-Bench**, a comprehensive benchmark for evaluating multimodal large models on optical coherence tomography (OCT) understanding. The benchmark covers diverse tasks spanning low-level perception, fine-grained anatomical recognition, clinical interpretation, and medical reasoning, aiming to systematically assess the visual comprehension, domain knowledge, and reasoning capabilities of existing multimodal models in ophthalmic imaging.
 
 ![Pipeline](fig/pipline.png)
 
 The expected structure of files is:
-
 
 ```
 OCT-Bench
@@ -50,26 +53,28 @@ Please refer to the code repository:
 
 https://github.com/vllm-project/vllm
 
+https://github.com/ZJU4HealthCare/HealthGPT
 
+https://github.com/alibaba-damo-academy/Lingshu_MCP
+
+https://github.com/ZJUI-AI4H/Hulu-Med
+
+https://github.com/mbzuai-oryx/MediX-R1
+
+https://github.com/UbiquantAI/Fleming-VL
 ```
 ## 💥 Inference <a id="inference"></a>
 
 ```
-python inference.py \
-  --input data/input.jsonl \
-  --output data/output.jsonl \
-  --model_path /path/to/InternVL2.5-sft
+conda activate vllm
+
+bash run_vllm.sh
 ```
 ## 🤖 Evaluation <a id="evaluation"></a>
 
+The evaluation results are automatically saved to:
+
+```text
+./results/<model_name>/summary.json
 ```
-python evaluation/eval_acc_f1.py \
-  --test_file data/vqa_test.jsonl \
-  --inference_file results/inference.jsonl \
-  --output_file results/eval_results.jsonl
-```
-
-
-
-
 
