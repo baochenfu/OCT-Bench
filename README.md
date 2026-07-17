@@ -21,13 +21,12 @@
 ## 🌟 Overview <a id="overview"></a>
 
 <p align="center">
-  <img src="fig/overview.png" alt="Overview" width="550">
+  <img src="fig/overview.png" alt="Overview">
 </p>
 
 We construct **MMKU-Bench**, a comprehensive benchmark for multimodal knowledge updating, using free-form natural language knowledge to evaluate the effectiveness, robustness, and logical consistency of various knowledge injection methods.
 
 ![Pipeline](fig/pipline.png)
-
 
 The expected structure of files is:
 
@@ -69,6 +68,7 @@ python evaluation/eval_acc_f1.py \
   --inference_file results/inference.jsonl \
   --output_file results/eval_results.jsonl
 ```
+
 
 
 
