@@ -20,6 +20,7 @@
 ## 🔔 News <a id="news"></a>
 
 - **[2026.07.21]** Our paper is publicly available at 📄[arXiv](https://arxiv.org/abs/2607.16609)
+- **[2026.07.18]** We release the OCT-Bench dataset at 🤗 [Huggingface Dataset](https://huggingface.co/datasets/baochenfu/OCT-Bench).
 - **[2026.07.17]** Code is available now!
 
 ## 🌟 Overview <a id="overview"></a>
