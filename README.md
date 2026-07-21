@@ -3,7 +3,7 @@
 
 # Can Multimodal Large Language Models Understand OCT?
 
-[![arXiv](https://img.shields.io/badge/arXiv-2603.15117-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2603.15117)
+[![arXiv](https://img.shields.io/badge/arXiv-2607.16609-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2607.16609)
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-OCT-f59e0b)](https://huggingface.co/datasets/baochenfu/OCT-Bench)
 [![GitHub](https://img.shields.io/badge/github-OCT-blue?logo=github&logoColor=white)](https://github.com/baochenfu/OCT-Bench)
 
@@ -19,7 +19,7 @@
   
 ## 🔔 News <a id="news"></a>
 
-
+- **[2026.07.21]** Our paper is publicly available at 📄[arXiv](https://arxiv.org/abs/2607.16609)
 - **[2026.07.17]** Code is available now!
 
 ## 🌟 Overview <a id="overview"></a>
